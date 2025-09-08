@@ -1,0 +1,67 @@
+---
+description: Git workflow and commit standards for the project
+---
+
+# Git Workflow Standards
+
+## Branch Naming
+
+- Feature branches: `feat/description-of-feature`
+- Bug fixes: `fix/description-of-bug`
+- Documentation: `docs/description-of-change`
+- Refactoring: `refactor/description-of-change`
+
+## Commit Message Format
+
+Follow conventional commits standard:
+
+```
+<type>: <description>
+
+[optional body]
+
+[optional footer]
+```
+
+### Commit Types
+
+- `feat`: New feature
+- `fix`: Bug fix
+- `docs`: Documentation changes
+- `style`: Code style changes (formatting, etc.)
+- `refactor`: Code refactoring
+- `test`: Adding or updating tests
+- `chore`: Maintenance tasks
+
+## File Management
+
+- **NEVER use `git add .`** - always be explicit about what files to include
+- Exclude workspace-specific files
+- Review staged changes with `git status` before committing
+- Use `git ls-files --others --exclude-standard` to see untracked files
+
+## Files to Version Control
+
+✅ **Include:**
+
+- Source code (`src/`)
+- Tests (`tests/`)
+- Documentation (`docs/`, `README.md`)
+- Configuration files (`requirements*.txt`, `setup.py`, `.gitignore`)
+
+❌ **Exclude:**
+
+- IDE/Editor specific files (`.vscode/`, `.idea/`)
+- Build artifacts (`__pycache__/`, `*.pyc`, `dist/`, `build/`)
+- Environment files (`.env`, `venv/`)
+- OS specific files (`.DS_Store`, `Thumbs.db`)
+
+## Pre-commit Workflow
+
+1. Format code: `black src/ tests/`
+2. Check linting: `flake8 src/ tests/`
+3. Type check: `mypy src/`
+4. Run tests: `pytest`
+5. Stage specific files: `git add <specific-files>`
+6. Review changes: `git status`
+7. Commit with conventional message

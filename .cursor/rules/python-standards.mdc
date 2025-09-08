@@ -1,0 +1,49 @@
+---
+globs: *.py
+---
+
+# Python Code Standards
+
+## Code Quality Tools
+
+This project uses the following development tools configured in [requirements-dev.txt](mdc:requirements-dev.txt):
+
+- **Black**: Code formatter (88 character line length)
+- **Flake8**: Style and error linter
+- **MyPy**: Static type checker
+- **Pytest**: Testing framework
+
+## Code Style Requirements
+
+- Follow PEP 8 guidelines
+- Use type hints for all function parameters and return values
+- Write docstrings for all public functions and classes using Google style
+- Maximum line length: 88 characters (Black default)
+- Use meaningful variable and function names
+
+## Import Organization
+
+- Standard library imports first
+- Third-party imports second
+- Local application imports last
+- Use absolute imports from `src.` package
+
+## Testing Standards
+
+- Write tests for all new functionality
+- Place tests in corresponding `tests/` subdirectories
+- Use pytest fixtures defined in [tests/conftest.py](mdc:tests/conftest.py)
+- Maintain or improve test coverage
+- Test file naming: `test_*.py`
+
+## Configuration Management
+
+- Use environment variables for runtime configuration
+- Define settings in [src/config/settings.py](mdc:src/config/settings.py)
+- Follow the Settings class pattern for configuration management
+
+## Error Handling
+
+- Use appropriate exception types
+- Include meaningful error messages
+- Log errors appropriately using the logging setup from [src/utils/helpers.py](mdc:src/utils/helpers.py)

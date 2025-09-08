@@ -1,0 +1,60 @@
+---
+description: Development tools setup and usage guide
+---
+
+# Development Tools Configuration
+
+## Tool Purposes
+
+- **Black** 🖤: Code formatter - ensures consistent code style
+- **Flake8** 🔍: Linter - checks style violations and programming errors
+- **MyPy** 🔒: Static type checker - catches type-related errors
+- **Pytest** ✅: Testing framework with fixtures and coverage
+- **Pre-commit** 🔄: Git hooks for automated quality checks
+
+## Current Setup Status
+
+✅ **Configured**: Tools are listed in [requirements-dev.txt](mdc:requirements-dev.txt)
+❌ **Missing**: Pre-commit hooks configuration (`.pre-commit-config.yaml` not created)
+
+## Usage Commands
+
+```bash
+# Format code
+black src/ tests/
+
+# Check style and errors
+flake8 src/ tests/
+
+# Type checking
+mypy src/
+
+# Run tests
+pytest
+
+# Run tests with coverage
+pytest --cov=src
+```
+
+## Integration Points
+
+- **CI/CD**: Tools should run in continuous integration
+- **IDE**: Configure editor plugins for real-time feedback
+- **Pre-commit**: Automatically run tools before each commit
+
+## Quality Workflow
+
+1. Write code with type hints
+2. Format with Black
+3. Fix Flake8 issues
+4. Resolve MyPy type errors
+5. Write and run tests
+6. Commit changes
+
+## Configuration Files Needed
+
+To complete the setup, create:
+
+- `.pre-commit-config.yaml` - Pre-commit hooks configuration
+- `pyproject.toml` or `setup.cfg` - Tool-specific settings (optional)
+- `.flake8` - Flake8 configuration (optional)

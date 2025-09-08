@@ -1,0 +1,50 @@
+---
+alwaysApply: true
+---
+
+# Hogwarts Agent Project Structure
+
+This is a Python project with a modular structure following best practices.
+
+## Main Entry Points
+
+- Main application: [src/main.py](mdc:src/main.py)
+- Package initialization: [src/**init**.py](mdc:src/__init__.py)
+
+## Core Architecture
+
+- **Core Logic**: [src/core/agent.py](mdc:src/core/agent.py) - Main HogwartsAgent class
+- **Configuration**: [src/config/settings.py](mdc:src/config/settings.py) - Settings management
+- **Utilities**: [src/utils/helpers.py](mdc:src/utils/helpers.py) - Helper functions
+
+## Configuration Files
+
+- **Dependencies**: [requirements.txt](mdc:requirements.txt) and [requirements-dev.txt](mdc:requirements-dev.txt)
+- **Package Setup**: [setup.py](mdc:setup.py)
+- **Git Ignore**: [.gitignore](mdc:.gitignore)
+
+## Testing Structure
+
+- **Test Configuration**: [tests/conftest.py](mdc:tests/conftest.py) - Pytest fixtures
+- **Main Tests**: [tests/test_main.py](mdc:tests/test_main.py)
+- **Core Tests**: [tests/test_core/test_agent.py](mdc:tests/test_core/test_agent.py)
+- **Utils Tests**: [tests/test_utils/test_helpers.py](mdc:tests/test_utils/test_helpers.py)
+- **Config Tests**: [tests/test_config/test_settings.py](mdc:tests/test_config/test_settings.py)
+
+## Documentation
+
+- **Main README**: [README.md](mdc:README.md)
+- **Getting Started**: [docs/getting-started.md](mdc:docs/getting-started.md)
+- **API Reference**: [docs/api-reference.md](mdc:docs/api-reference.md)
+- **Configuration Guide**: [docs/configuration.md](mdc:docs/configuration.md)
+- **Examples**: [docs/examples.md](mdc:docs/examples.md)
+- **Contributing**: [docs/contributing.md](mdc:docs/contributing.md)
+
+## Package Structure
+
+```
+src/
+├── core/          # Core business logic
+├── utils/         # Utility functions
+└── config/        # Configuration management
+```
