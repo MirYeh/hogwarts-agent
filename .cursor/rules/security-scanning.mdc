@@ -1,0 +1,34 @@
+---
+description: Security vulnerability scanning with Snyk MCP tool
+---
+
+# Security Vulnerability Scanning
+
+When writing or modifying code, always run the Snyk MCP tool to scan for security vulnerabilities.
+
+## When to Use Snyk Scanning
+
+- After adding new dependencies to [requirements.txt](mdc:requirements.txt) or [requirements-dev.txt](mdc:requirements-dev.txt)
+- When modifying existing code that handles sensitive data
+- Before committing changes that introduce new functionality
+- When updating or refactoring existing code
+- During code reviews and before merging pull requests
+
+## Snyk MCP Tool Usage
+
+Run vulnerability scans using the Snyk MCP tool to:
+
+- Identify known security vulnerabilities in dependencies
+- Check for security issues in the codebase
+- Get recommendations for fixing identified vulnerabilities
+- Ensure compliance with security best practices
+
+## Integration with Development Workflow
+
+1. Write or modify code
+2. Run Snyk MCP tool to scan for vulnerabilities
+3. Address any identified security issues
+4. Re-scan to verify fixes
+5. Proceed with testing and commit process
+
+This ensures that security vulnerabilities are caught early in the development process and addressed before they reach production.
